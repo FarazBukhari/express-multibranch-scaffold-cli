@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-event-driven'; export async function register(app:Express){ app.get('/v1/recipes/event-driven/ping', (_req,res)=>res.json({ok:true,feature:'recipes/event-driven'})); }
