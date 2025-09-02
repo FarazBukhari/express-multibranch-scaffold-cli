@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='devops-docker-compose'; export async function register(app:Express){ app.get('/v1/devops/docker-compose/ping', (_req,res)=>res.json({ok:true,feature:'devops/docker-compose'})); }
