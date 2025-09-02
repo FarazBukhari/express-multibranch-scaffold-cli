@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='storage-firebase-storage'; export async function register(app:Express){ app.get('/v1/storage/firebase-storage/ping', (_req,res)=>res.json({ok:true,feature:'storage/firebase-storage'})); }
