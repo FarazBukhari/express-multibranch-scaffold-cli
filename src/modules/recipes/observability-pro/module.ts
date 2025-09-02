@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-observability-pro'; export async function register(app:Express){ app.get('/v1/recipes/observability-pro/ping', (_req,res)=>res.json({ok:true,feature:'recipes/observability-pro'})); }
