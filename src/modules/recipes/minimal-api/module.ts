@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-minimal-api'; export async function register(app:Express){ app.get('/v1/recipes/minimal-api/ping', (_req,res)=>res.json({ok:true,feature:'recipes/minimal-api'})); }
