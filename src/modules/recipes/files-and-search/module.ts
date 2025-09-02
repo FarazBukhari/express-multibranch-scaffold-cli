@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-files-and-search'; export async function register(app:Express){ app.get('/v1/recipes/files-and-search/ping', (_req,res)=>res.json({ok:true,feature:'recipes/files-and-search'})); }
