@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='db-mysql-prisma'; export async function register(app:Express){ app.get('/v1/db/mysql-prisma/ping', (_req,res)=>res.json({ok:true,feature:'db/mysql-prisma'})); }
