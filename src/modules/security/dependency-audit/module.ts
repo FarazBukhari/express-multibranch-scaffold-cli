@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='security-dependency-audit'; export async function register(app:Express){ app.get('/v1/security/dependency-audit/ping', (_req,res)=>res.json({ok:true,feature:'security/dependency-audit'})); }
