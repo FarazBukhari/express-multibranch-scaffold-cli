@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='admin-adminjs'; export async function register(app:Express){ app.get('/v1/admin/adminjs/ping', (_req,res)=>res.json({ok:true,feature:'admin/adminjs'})); }
