@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='auth-passwordless-magiclink'; export async function register(app:Express){ app.get('/v1/auth/passwordless-magiclink/ping', (_req,res)=>res.json({ok:true,feature:'auth/passwordless-magiclink'})); }
