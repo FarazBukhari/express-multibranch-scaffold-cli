@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='db-postgres-prisma'; export async function register(app:Express){ app.get('/v1/db/postgres-prisma/ping', (_req,res)=>res.json({ok:true,feature:'db/postgres-prisma'})); }
