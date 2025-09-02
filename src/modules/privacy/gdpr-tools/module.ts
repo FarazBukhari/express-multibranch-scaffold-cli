@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='privacy-gdpr-tools'; export async function register(app:Express){ app.get('/v1/privacy/gdpr-tools/ping', (_req,res)=>res.json({ok:true,feature:'privacy/gdpr-tools'})); }
