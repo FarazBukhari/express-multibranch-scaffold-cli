@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='devops-terraform-aws'; export async function register(app:Express){ app.get('/v1/devops/terraform-aws/ping', (_req,res)=>res.json({ok:true,feature:'devops/terraform-aws'})); }
