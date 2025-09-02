@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='storage-gcs'; export async function register(app:Express){ app.get('/v1/storage/gcs/ping', (_req,res)=>res.json({ok:true,feature:'storage/gcs'})); }
