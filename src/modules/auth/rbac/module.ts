@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='auth-rbac'; export async function register(app:Express){ app.get('/v1/auth/rbac/ping', (_req,res)=>res.json({ok:true,feature:'auth/rbac'})); }
