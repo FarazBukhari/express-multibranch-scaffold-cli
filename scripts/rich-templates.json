@@ -1,0 +1,102 @@
+{
+  "db/mongodb-mongoose": {
+    "files": {
+      "src/modules/db/mongodb-mongoose/module.ts": "templates/modules/db/mongodb-mongoose/module.ts"
+    },
+    "deps": [
+      "mongoose"
+    ]
+  },
+  "auth/local-jwt": {
+    "files": {
+      "src/modules/auth/local-jwt/module.ts": "templates/modules/auth/local-jwt/module.ts"
+    },
+    "deps": [
+      "bcryptjs",
+      "jsonwebtoken",
+      "mongoose"
+    ]
+  },
+  "api/rest-openapi": {
+    "files": {
+      "src/modules/api/rest-openapi/module.ts": "templates/modules/api/rest-openapi/module.ts"
+    },
+    "deps": [
+      "swagger-ui-express"
+    ]
+  },
+  "api/rate-limit": {
+    "files": {
+      "src/modules/api/rate-limit/module.ts": "templates/modules/api/rate-limit/module.ts"
+    },
+    "deps": [
+      "express-rate-limit"
+    ]
+  },
+  "storage/s3-basic": {
+    "files": {
+      "src/modules/storage/s3-basic/module.ts": "templates/modules/storage/s3-basic/module.ts"
+    },
+    "deps": [
+      "@aws-sdk/client-s3"
+    ]
+  },
+  "storage/image-processing": {
+    "files": {
+      "src/modules/storage/image-processing/module.ts": "templates/modules/storage/image-processing/module.ts"
+    },
+    "deps": [
+      "sharp"
+    ]
+  },
+  "storage/resumable-uploads": {
+    "files": {
+      "src/modules/storage/resumable-uploads/module.ts": "templates/modules/storage/resumable-uploads/module.ts"
+    },
+    "deps": [
+      "tus-node-server"
+    ]
+  },
+  "jobs/cron": {
+    "files": {
+      "src/modules/jobs/cron/module.ts": "templates/modules/jobs/cron/module.ts"
+    },
+    "deps": [
+      "node-cron"
+    ]
+  },
+  "payments/stripe-checkout": {
+    "files": {
+      "src/modules/payments/stripe-checkout/module.ts": "templates/modules/payments/stripe-checkout/module.ts"
+    },
+    "deps": [
+      "stripe"
+    ]
+  },
+  "email/smtp-nodemailer": {
+    "files": {
+      "src/modules/email/smtp-nodemailer/module.ts": "templates/modules/email/smtp-nodemailer/module.ts"
+    },
+    "deps": [
+      "nodemailer"
+    ]
+  },
+  "i18n/i18next": {
+    "files": {
+      "src/modules/i18n/i18next/module.ts": "templates/modules/i18n/i18next/module.ts"
+    },
+    "deps": [
+      "i18next",
+      "i18next-http-middleware",
+      "i18next-fs-backend"
+    ]
+  },
+  "realtime/socketio": {
+    "files": {
+      "src/modules/realtime/socketio/module.ts": "templates/modules/realtime/socketio/module.ts"
+    },
+    "deps": [
+      "socket.io"
+    ]
+  }
+}

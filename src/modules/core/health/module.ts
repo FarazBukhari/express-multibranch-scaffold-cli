@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='core-health'; export async function register(app: Express){ app.get('/health',(_req,res)=>res.json({ok:true})); }

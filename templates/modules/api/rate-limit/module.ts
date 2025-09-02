@@ -1,0 +1,1 @@
+import type { Express } from 'express'; import rateLimit from 'express-rate-limit'; export const name='api-rate-limit'; export async function register(app:Express){ const limiter=rateLimit({windowMs:15*60*1000,max:100,standardHeaders:true,legacyHeaders:false}); app.use('/v1/', limiter); }

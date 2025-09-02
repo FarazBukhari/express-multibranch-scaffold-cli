@@ -1,0 +1,166 @@
+{
+  "stack/express": [],
+  "auth/local-jwt": [
+    "bcryptjs",
+    "jsonwebtoken",
+    "mongoose"
+  ],
+  "auth/local-session": [
+    "express-session",
+    "cookie-parser",
+    "csurf"
+  ],
+  "auth/google-oauth": [
+    "passport",
+    "passport-google-oauth20",
+    "express-session"
+  ],
+  "auth/github-oauth": [
+    "passport",
+    "passport-github2",
+    "express-session"
+  ],
+  "auth/apple-oauth": [
+    "passport",
+    "passport-apple",
+    "express-session"
+  ],
+  "auth/passwordless-magiclink": [
+    "nodemailer",
+    "nanoid"
+  ],
+  "auth/rbac": [
+    "@casl/ability"
+  ],
+  "db/postgres-prisma": [
+    "@prisma/client"
+  ],
+  "db/mysql-prisma": [
+    "@prisma/client"
+  ],
+  "db/mongodb-mongoose": [
+    "mongoose"
+  ],
+  "db/audit-softdelete": [],
+  "api/rest-openapi": [
+    "swagger-ui-express"
+  ],
+  "api/rate-limit": [
+    "express-rate-limit"
+  ],
+  "storage/s3-basic": [
+    "@aws-sdk/client-s3"
+  ],
+  "storage/s3-presigned": [
+    "@aws-sdk/client-s3",
+    "@aws-sdk/s3-request-presigner"
+  ],
+  "storage/gcs": [
+    "@google-cloud/storage"
+  ],
+  "storage/azure-blob": [
+    "@azure/storage-blob"
+  ],
+  "storage/firebase-storage": [
+    "firebase-admin"
+  ],
+  "storage/image-processing": [
+    "sharp"
+  ],
+  "storage/resumable-uploads": [
+    "tus-node-server"
+  ],
+  "realtime/socketio": [
+    "socket.io"
+  ],
+  "realtime/ws": [
+    "ws"
+  ],
+  "jobs/cron": [
+    "node-cron"
+  ],
+  "jobs/temporal": [
+    "@temporalio/client",
+    "@temporalio/worker"
+  ],
+  "payments/stripe-checkout": [
+    "stripe"
+  ],
+  "payments/stripe-subscriptions": [
+    "stripe"
+  ],
+  "payments/paypal": [
+    "@paypal/checkout-server-sdk"
+  ],
+  "email/smtp-nodemailer": [
+    "nodemailer",
+    "mjml",
+    "handlebars"
+  ],
+  "email/sendgrid": [
+    "@sendgrid/mail"
+  ],
+  "email/ses": [
+    "@aws-sdk/client-sesv2"
+  ],
+  "notify/twilio-sms": [
+    "twilio"
+  ],
+  "notify/push-fcm": [
+    "firebase-admin"
+  ],
+  "obs/pino-pretty": [],
+  "obs/opentelemetry": [
+    "@opentelemetry/api",
+    "@opentelemetry/sdk-node"
+  ],
+  "obs/sentry": [
+    "@sentry/node"
+  ],
+  "security/csrf-cors": [
+    "csurf",
+    "cors",
+    "cookie-parser"
+  ],
+  "security/dependency-audit": [],
+  "privacy/gdpr-tools": [],
+  "devops/github-actions": [],
+  "devops/docker-compose": [],
+  "devops/kubernetes": [],
+  "devops/terraform-aws": [],
+  "runtime/pm2": [],
+  "search/meilisearch": [
+    "meilisearch"
+  ],
+  "search/typesense": [
+    "typesense"
+  ],
+  "search/elasticsearch": [
+    "@elastic/elasticsearch"
+  ],
+  "admin/adminjs": [
+    "adminjs",
+    "@adminjs/express",
+    "@adminjs/mongoose"
+  ],
+  "i18n/i18next": [
+    "i18next",
+    "i18next-http-middleware",
+    "i18next-fs-backend"
+  ],
+  "analytics/posthog": [
+    "posthog-node"
+  ],
+  "firebase/auth": [
+    "firebase-admin"
+  ],
+  "firebase/firestore": [
+    "firebase-admin"
+  ],
+  "firebase/storage": [
+    "firebase-admin"
+  ],
+  "firebase/messaging": [
+    "firebase-admin"
+  ]
+}
