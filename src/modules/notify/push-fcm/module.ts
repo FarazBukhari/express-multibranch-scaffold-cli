@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='notify-push-fcm'; export async function register(app:Express){ app.get('/v1/notify/push-fcm/ping', (_req,res)=>res.json({ok:true,feature:'notify/push-fcm'})); }
