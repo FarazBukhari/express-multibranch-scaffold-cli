@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='auth-local-session'; export async function register(app:Express){ app.get('/v1/auth/local-session/ping', (_req,res)=>res.json({ok:true,feature:'auth/local-session'})); }
