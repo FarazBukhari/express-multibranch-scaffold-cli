@@ -18,7 +18,8 @@
     "express": "^4.19.2",
     "dotenv": "^16.4.5",
     "pino": "^9.3.2",
-    "pino-http": "^10.3.0"
+    "pino-http": "^10.3.0",
+    "sharp": "*"
   },
   "devDependencies": {
     "typescript": "^5.5.4",
