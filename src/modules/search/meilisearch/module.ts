@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='search-meilisearch'; export async function register(app:Express){ app.get('/v1/search/meilisearch/ping', (_req,res)=>res.json({ok:true,feature:'search/meilisearch'})); }
