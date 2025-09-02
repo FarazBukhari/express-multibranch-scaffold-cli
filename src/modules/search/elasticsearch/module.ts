@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='search-elasticsearch'; export async function register(app:Express){ app.get('/v1/search/elasticsearch/ping', (_req,res)=>res.json({ok:true,feature:'search/elasticsearch'})); }
