@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='search-typesense'; export async function register(app:Express){ app.get('/v1/search/typesense/ping', (_req,res)=>res.json({ok:true,feature:'search/typesense'})); }
