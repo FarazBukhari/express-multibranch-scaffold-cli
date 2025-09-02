@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-firebase-mini'; export async function register(app:Express){ app.get('/v1/recipes/firebase-mini/ping', (_req,res)=>res.json({ok:true,feature:'recipes/firebase-mini'})); }
