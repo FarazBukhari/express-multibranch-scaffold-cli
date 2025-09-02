@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='email-ses'; export async function register(app:Express){ app.get('/v1/email/ses/ping', (_req,res)=>res.json({ok:true,feature:'email/ses'})); }
