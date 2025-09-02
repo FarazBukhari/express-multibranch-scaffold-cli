@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='runtime-pm2'; export async function register(app:Express){ app.get('/v1/runtime/pm2/ping', (_req,res)=>res.json({ok:true,feature:'runtime/pm2'})); }
