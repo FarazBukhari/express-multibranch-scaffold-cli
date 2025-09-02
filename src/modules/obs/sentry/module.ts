@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='obs-sentry'; export async function register(app:Express){ app.get('/v1/obs/sentry/ping', (_req,res)=>res.json({ok:true,feature:'obs/sentry'})); }
