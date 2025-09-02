@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='recipes-stripe-saas'; export async function register(app:Express){ app.get('/v1/recipes/stripe-saas/ping', (_req,res)=>res.json({ok:true,feature:'recipes/stripe-saas'})); }
