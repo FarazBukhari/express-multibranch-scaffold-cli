@@ -1,0 +1,1 @@
+import type { Express } from 'express'; import cron from 'node-cron'; export const name='jobs-cron'; export async function register(app:Express){ cron.schedule('* * * * *', ()=>{ console.log('[cron] tick', new Date().toISOString()); }); app.get('/v1/jobs/cron/status', (_req,res)=>res.json({running:true})); }
