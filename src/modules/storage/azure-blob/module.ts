@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='storage-azure-blob'; export async function register(app:Express){ app.get('/v1/storage/azure-blob/ping', (_req,res)=>res.json({ok:true,feature:'storage/azure-blob'})); }
