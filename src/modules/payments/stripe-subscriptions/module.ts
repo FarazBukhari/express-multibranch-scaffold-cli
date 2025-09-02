@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='payments-stripe-subscriptions'; export async function register(app:Express){ app.get('/v1/payments/stripe-subscriptions/ping', (_req,res)=>res.json({ok:true,feature:'payments/stripe-subscriptions'})); }
