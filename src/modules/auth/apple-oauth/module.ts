@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='auth-apple-oauth'; export async function register(app:Express){ app.get('/v1/auth/apple-oauth/ping', (_req,res)=>res.json({ok:true,feature:'auth/apple-oauth'})); }
