@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='jobs-temporal'; export async function register(app:Express){ app.get('/v1/jobs/temporal/ping', (_req,res)=>res.json({ok:true,feature:'jobs/temporal'})); }
