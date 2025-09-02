@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='payments-paypal'; export async function register(app:Express){ app.get('/v1/payments/paypal/ping', (_req,res)=>res.json({ok:true,feature:'payments/paypal'})); }
