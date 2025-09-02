@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='storage-s3-presigned'; export async function register(app:Express){ app.get('/v1/storage/s3-presigned/ping', (_req,res)=>res.json({ok:true,feature:'storage/s3-presigned'})); }
