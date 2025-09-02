@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='firebase-firestore'; export async function register(app:Express){ app.get('/v1/firebase/firestore/ping', (_req,res)=>res.json({ok:true,feature:'firebase/firestore'})); }
