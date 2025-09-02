@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='devops-github-actions'; export async function register(app:Express){ app.get('/v1/devops/github-actions/ping', (_req,res)=>res.json({ok:true,feature:'devops/github-actions'})); }
