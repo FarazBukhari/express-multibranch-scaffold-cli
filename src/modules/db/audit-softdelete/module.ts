@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='db-audit-softdelete'; export async function register(app:Express){ app.get('/v1/db/audit-softdelete/ping', (_req,res)=>res.json({ok:true,feature:'db/audit-softdelete'})); }
