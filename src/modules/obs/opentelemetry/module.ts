@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='obs-opentelemetry'; export async function register(app:Express){ app.get('/v1/obs/opentelemetry/ping', (_req,res)=>res.json({ok:true,feature:'obs/opentelemetry'})); }
