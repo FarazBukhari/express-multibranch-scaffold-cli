@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='notify-twilio-sms'; export async function register(app:Express){ app.get('/v1/notify/twilio-sms/ping', (_req,res)=>res.json({ok:true,feature:'notify/twilio-sms'})); }
