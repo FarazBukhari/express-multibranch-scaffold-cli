@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='analytics-posthog'; export async function register(app:Express){ app.get('/v1/analytics/posthog/ping', (_req,res)=>res.json({ok:true,feature:'analytics/posthog'})); }
