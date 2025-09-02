@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='realtime-ws'; export async function register(app:Express){ app.get('/v1/realtime/ws/ping', (_req,res)=>res.json({ok:true,feature:'realtime/ws'})); }
