@@ -1,0 +1,1 @@
+import type { Express } from 'express'; export const name='auth-github-oauth'; export async function register(app:Express){ app.get('/v1/auth/github-oauth/ping', (_req,res)=>res.json({ok:true,feature:'auth/github-oauth'})); }
